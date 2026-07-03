@@ -47,7 +47,7 @@ In dieser Lerneinheit lernen Sie: Wie berechnet man die Nettofläche einer Fassa
 
 <center>
 
-![Haus mit Wärmedämmung](assets/images/haus_klimaqualitaet.jpg "[_Quelle: Pixabay_]")<!-- style="max-width: 550px; width: 100%" -->
+![3D-Visualisierung eines modernen Hauses im Bau mit Energieeffizienz-Skala, Bauplänen und Laptop im Hintergrund.](assets/images/haus_klimaqualitaet.jpg "Modernes Haus im Bau als 3D-Visualisierung mit Bauplänen, Laptop und Energieeffizienz-Skala. Bild von [kjpargeter via Magnific](https://www.magnific.com/de/fotos-kostenlos/im-modernen-stil-haus-im-bau_997935.htm), kostenloses Foto.")<!-- style="max-width: 550px; width: 100%" -->
 
 </center>
 
@@ -232,6 +232,6 @@ Drei Fehler tauchen bei dieser Aufgabenstellung besonders häufig auf. Vermeiden
 
 <center>
 
-![Jubel](assets/images/colorfull_jumping.jpg "_Quelle: Pixabay, geralt_")<!-- style="max-width: 400px; width: 100%" -->
+![Bunte Silhouetten mehrerer springender Menschen vor weißem Hintergrund als Symbol für Freude, Spaß und Lebensfreude.](assets/images/colorfull_jumping.jpg "Farbige Silhouetten springender Menschen als Ausdruck von Freude und Spaß. Bild von [geralt via Pixabay](https://pixabay.com/de/illustrations/freude-springen-luftsprung-spa%C3%9F-3940425/), Pixabay Content License, veröffentlicht am 19. Januar 2019.")<!-- style="max-width: 400px; width: 100%" -->
 
 </center>
